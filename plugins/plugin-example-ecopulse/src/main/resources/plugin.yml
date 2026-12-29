@@ -1,0 +1,16 @@
+name: EcoPulse
+version: 0.1.0-SNAPSHOT
+main: net.mineserve.examples.ecopulse.EcoPulsePlugin
+api-version: "1.21"
+authors: [MineServe]
+description: Dynamic supply-demand pricing & store-triggered server-wide XP/Haste surge
+commands:
+  ecopulse:
+    description: View dynamic market prices or trigger a store server-wide surge
+    usage: /ecopulse <price|sell|surge> ...
+    permission: ecopulse.use
+permissions:
+  ecopulse.use:
+    default: true
+  ecopulse.admin:
+    default: op

@@ -1,0 +1,15 @@
+{
+  "name": "mineserve-platform",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:web": "bun run --cwd apps/web dev",
+    "check:web": "bun run --cwd apps/web check",
+    "build:web": "bun run --cwd apps/web build",
+    "test:web": "bun test --cwd apps/web",
+    "build:plugins": "cd plugins && ./gradlew build"
+  }
+}

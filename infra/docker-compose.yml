@@ -1,0 +1,132 @@
+services:
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - web
+    networks:
+      - mineserve_net
+
+  web:
+    image: ghcr.io/${GITHUB_ORG:-mineserve}/mineserve-web:latest
+    build:
+      context: ../apps/web
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    env_file: .env
+    expose:
+      - "3000"
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - mineserve_net
+
+  velocity:
+    image: itzg/mc-proxy
+    restart: unless-stopped
+    ports:
+      - "25565:25565"
+    environment:
+      TYPE: VELOCITY
+      MEMORY: 1G
+      VELOCITY_SECRET: ${VELOCITY_SECRET}
+    volumes:
+      - ./data/velocity:/server
+    mem_limit: 1536m
+    depends_on:
+      - lobby
+      - survival
+    networks:
+      - mineserve_net
+
+  lobby:
+    image: itzg/minecraft-server
+    restart: unless-stopped
+    environment:
+      EULA: "TRUE"
+      TYPE: PAPER
+      VERSION: "1.21.4"
+      MEMORY: 2G
+    volumes:
+      - ./data/lobby:/data
+    mem_limit: 2800m
+    expose:
+      - "25565"
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - mineserve_net
+
+  survival:
+    image: itzg/minecraft-server
+    restart: unless-stopped
+    environment:
+      EULA: "TRUE"
+      TYPE: PAPER
+      VERSION: "1.21.4"
+      MEMORY: 4G
+    volumes:
+      - ./data/survival:/data
+    mem_limit: 5200m
+    expose:
+      - "25565"
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - mineserve_net
+
+  mysql:
+    image: mysql:8.0
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+    volumes:
+      - ./data/mysql:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - mineserve_net
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - ./data/redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - mineserve_net
+
+volumes:
+  caddy_data:
+  caddy_config:
+
+networks:
+  mineserve_net:
+    driver: bridge

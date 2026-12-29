@@ -1,0 +1,6 @@
+name: MineServePaperBridge
+version: 0.1.0-SNAPSHOT
+main: net.mineserve.paper.MineServePaperBridge
+api-version: "1.21"
+authors: [MineServe]
+description: Redis delivery & heartbeat bridge for MineServe Paper nodes

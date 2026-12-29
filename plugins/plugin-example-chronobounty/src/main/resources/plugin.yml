@@ -1,0 +1,16 @@
+name: ChronoBounty
+version: 0.1.0-SNAPSHOT
+main: net.mineserve.examples.chronobounty.ChronoBountyPlugin
+api-version: "1.21"
+authors: [MineServe]
+description: Dynamic timed bounty & immunity shield plugin for MineServe nodes
+commands:
+  chronobounty:
+    description: Manage active player bounties and store-granted immunity shields
+    usage: /chronobounty <place|grant-immunity|status> ...
+    permission: chronobounty.use
+permissions:
+  chronobounty.use:
+    default: true
+  chronobounty.admin:
+    default: op

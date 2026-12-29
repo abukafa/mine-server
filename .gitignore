@@ -1,0 +1,24 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+infra/.env
+
+# Dependencies & Build Artifacts
+node_modules/
+apps/web/.svelte-kit/
+apps/web/build/
+apps/web/dist/
+plugins/.gradle/
+plugins/**/build/
+*.jar
+
+# Runtime / Docker Data Volumes
+infra/data/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

@@ -1,0 +1,186 @@
+{
+  "brand": "MineServe",
+  "source": "mockup.webp",
+  "images": {
+    "hero-bg.webp": {
+      "source_box": [
+        195,
+        44,
+        480,
+        271
+      ],
+      "width": 1600,
+      "height": 900,
+      "master_path": "assets/web-ui/images/hero-bg.webp",
+      "web_path": "/assets/mockup/images/hero-bg.webp"
+    },
+    "server-hub-lobby.webp": {
+      "source_box": [
+        92,
+        349,
+        177,
+        474
+      ],
+      "width": 600,
+      "height": 800,
+      "master_path": "assets/web-ui/images/server-hub-lobby.webp",
+      "web_path": "/assets/mockup/images/server-hub-lobby.webp"
+    },
+    "server-survival-smp.webp": {
+      "source_box": [
+        197,
+        349,
+        281,
+        474
+      ],
+      "width": 600,
+      "height": 800,
+      "master_path": "assets/web-ui/images/server-survival-smp.webp",
+      "web_path": "/assets/mockup/images/server-survival-smp.webp"
+    },
+    "server-bounty-gta.webp": {
+      "source_box": [
+        303,
+        349,
+        387,
+        474
+      ],
+      "width": 600,
+      "height": 800,
+      "master_path": "assets/web-ui/images/server-bounty-gta.webp",
+      "web_path": "/assets/mockup/images/server-bounty-gta.webp"
+    },
+    "news-marketplace.webp": {
+      "source_box": [
+        64,
+        635,
+        169,
+        697
+      ],
+      "width": 800,
+      "height": 500,
+      "master_path": "assets/web-ui/images/news-marketplace.webp",
+      "web_path": "/assets/mockup/images/news-marketplace.webp"
+    },
+    "news-velocity-paper.webp": {
+      "source_box": [
+        176,
+        628,
+        304,
+        700
+      ],
+      "width": 800,
+      "height": 500,
+      "master_path": "assets/web-ui/images/news-velocity-paper.webp",
+      "web_path": "/assets/mockup/images/news-velocity-paper.webp"
+    },
+    "news-season-ranks.webp": {
+      "source_box": [
+        312,
+        635,
+        416,
+        697
+      ],
+      "width": 800,
+      "height": 500,
+      "master_path": "assets/web-ui/images/news-season-ranks.webp",
+      "web_path": "/assets/mockup/images/news-season-ranks.webp"
+    },
+    "feature-velocity-proxy.webp": {
+      "source_box": [
+        246,
+        853,
+        423,
+        956
+      ],
+      "width": 960,
+      "height": 600,
+      "master_path": "assets/web-ui/images/feature-velocity-proxy.webp",
+      "web_path": "/assets/mockup/images/feature-velocity-proxy.webp"
+    },
+    "feature-creator-marketplace.webp": {
+      "source_box": [
+        56,
+        989,
+        234,
+        1094
+      ],
+      "width": 960,
+      "height": 600,
+      "master_path": "assets/web-ui/images/feature-creator-marketplace.webp",
+      "web_path": "/assets/mockup/images/feature-creator-marketplace.webp"
+    },
+    "feature-bounty-economy.webp": {
+      "source_box": [
+        245,
+        1126,
+        423,
+        1229
+      ],
+      "width": 960,
+      "height": 600,
+      "master_path": "assets/web-ui/images/feature-bounty-economy.webp",
+      "web_path": "/assets/mockup/images/feature-bounty-economy.webp"
+    },
+    "feature-web-dashboard.webp": {
+      "source_box": [
+        70,
+        1266,
+        217,
+        1367
+      ],
+      "width": 960,
+      "height": 600,
+      "master_path": "assets/web-ui/images/feature-web-dashboard.webp",
+      "web_path": "/assets/mockup/images/feature-web-dashboard.webp"
+    },
+    "item-weapons-pack.webp": {
+      "source_box": [
+        34,
+        1588,
+        131,
+        1685
+      ],
+      "width": 600,
+      "height": 600,
+      "master_path": "assets/web-ui/images/item-weapons-pack.webp",
+      "web_path": "/assets/mockup/images/item-weapons-pack.webp"
+    },
+    "item-core-bridge.webp": {
+      "source_box": [
+        139,
+        1588,
+        236,
+        1685
+      ],
+      "width": 600,
+      "height": 600,
+      "master_path": "assets/web-ui/images/item-core-bridge.webp",
+      "web_path": "/assets/mockup/images/item-core-bridge.webp"
+    },
+    "item-cosmetics-pets.webp": {
+      "source_box": [
+        244,
+        1588,
+        341,
+        1685
+      ],
+      "width": 600,
+      "height": 600,
+      "master_path": "assets/web-ui/images/item-cosmetics-pets.webp",
+      "web_path": "/assets/mockup/images/item-cosmetics-pets.webp"
+    },
+    "item-lobby-schematic.webp": {
+      "source_box": [
+        350,
+        1588,
+        447,
+        1685
+      ],
+      "width": 600,
+      "height": 600,
+      "master_path": "assets/web-ui/images/item-lobby-schematic.webp",
+      "web_path": "/assets/mockup/images/item-lobby-schematic.webp"
+    }
+  }
+}

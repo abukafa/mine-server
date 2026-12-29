@@ -1,0 +1,14 @@
+name: AetherRelics
+version: 0.1.0-SNAPSHOT
+main: net.mineserve.examples.aetherrelics.AetherRelicsPlugin
+api-version: "1.21"
+authors: [MineServe]
+description: Soulbound custom artifacts with PDC order-id anti-dupe and skill cooldowns
+commands:
+  aetherrelics:
+    description: Issue soulbound relics from the MineServe Store
+    usage: /aetherrelics give <player> <dash_blade|void_anchor> <order_id>
+    permission: aetherrelics.admin
+permissions:
+  aetherrelics.admin:
+    default: op

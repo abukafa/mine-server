@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 48" preserveAspectRatio="none" aria-hidden="true">
+  <rect width="1200" height="48" fill="transparent"/>
+  <path d="M0,0 H1200 V12 H1140 V24 H1080 V12 H1020 V36 H960 V24 H900 V12 H840 V24 H780 V36 H720 V12 H660 V24 H600 V12 H540 V36 H480 V24 H420 V12 H360 V24 H300 V36 H240 V12 H180 V24 H120 V12 H60 V24 H0 Z" fill="#1D1C1B"/>
+  <rect x="120" y="24" width="60" height="12" fill="#2A2826"/>
+  <rect x="360" y="12" width="60" height="12" fill="#2A2826"/>
+  <rect x="600" y="24" width="60" height="12" fill="#2A2826"/>
+  <rect x="840" y="12" width="60" height="12" fill="#2A2826"/>
+  <rect x="1080" y="24" width="60" height="12" fill="#2A2826"/>
+</svg>
